@@ -6,6 +6,7 @@ using MiApp.Application.Features.Events.Commands.CreateEvent;
 using MiApp.Application.Features.Events.Commands.EditEvent;
 using MiApp.Application.Features.Events.Queries.GetAllEvents;
 using MiApp.Application.Features.Events.Queries.GetEventById;
+using MiApp.Application.Features.Events.Queries.SearchAndFilterEvents;
 
 namespace MiApp.API.Controllers;
 
@@ -30,6 +31,41 @@ public class EventsController : ControllerBase
         try
         {
             var query = new GetAllEventsQuery { OnlyActive = onlyActive };
+            var events = await _mediator.Send(query);
+            return Ok(events);
+        }
+        catch (Exception ex)
+        {
+            return BadRequest(new { error = ex.Message });
+        }
+    }
+
+    /// <summary>
+    /// Buscar y filtrar eventos
+    /// </summary>
+    [HttpGet("search")]
+    [AllowAnonymous]
+    public async Task<IActionResult> SearchAndFilterEvents(
+        [FromQuery] string? searchTerm = null,
+        [FromQuery] string? location = null,
+        [FromQuery] DateTime? startDate = null,
+        [FromQuery] DateTime? endDate = null,
+        [FromQuery] bool? onlyActive = true,
+        [FromQuery] int pageNumber = 1,
+        [FromQuery] int pageSize = 10)
+    {
+        try
+        {
+            var query = new SearchAndFilterEventsQuery
+            {
+                SearchTerm = searchTerm,
+                Location = location,
+                StartDate = startDate,
+                EndDate = endDate,
+                OnlyActive = onlyActive,
+                PageNumber = pageNumber,
+                PageSize = pageSize
+            };
             var events = await _mediator.Send(query);
             return Ok(events);
         }
