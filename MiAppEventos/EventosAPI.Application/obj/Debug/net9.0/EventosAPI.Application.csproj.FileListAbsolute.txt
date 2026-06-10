@@ -1,0 +1,16 @@
+C:\Users\Usuario\Downloads\bruno\MiAppEventos\EventosAPI.Application\bin\Debug\net9.0\EventosAPI.Application.deps.json
+C:\Users\Usuario\Downloads\bruno\MiAppEventos\EventosAPI.Application\bin\Debug\net9.0\EventosAPI.Application.dll
+C:\Users\Usuario\Downloads\bruno\MiAppEventos\EventosAPI.Application\bin\Debug\net9.0\EventosAPI.Application.pdb
+C:\Users\Usuario\Downloads\bruno\MiAppEventos\EventosAPI.Application\bin\Debug\net9.0\EventosAPI.Domain.dll
+C:\Users\Usuario\Downloads\bruno\MiAppEventos\EventosAPI.Application\bin\Debug\net9.0\EventosAPI.Domain.pdb
+C:\Users\Usuario\Downloads\bruno\MiAppEventos\EventosAPI.Application\obj\Debug\net9.0\EventosAPI.Application.csproj.AssemblyReference.cache
+C:\Users\Usuario\Downloads\bruno\MiAppEventos\EventosAPI.Application\obj\Debug\net9.0\EventosAPI.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Downloads\bruno\MiAppEventos\EventosAPI.Application\obj\Debug\net9.0\EventosAPI.Application.AssemblyInfoInputs.cache
+C:\Users\Usuario\Downloads\bruno\MiAppEventos\EventosAPI.Application\obj\Debug\net9.0\EventosAPI.Application.AssemblyInfo.cs
+C:\Users\Usuario\Downloads\bruno\MiAppEventos\EventosAPI.Application\obj\Debug\net9.0\EventosAPI.Application.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Downloads\bruno\MiAppEventos\EventosAPI.Application\obj\Debug\net9.0\EventosAPI.Application.sourcelink.json
+C:\Users\Usuario\Downloads\bruno\MiAppEventos\EventosAPI.Application\obj\Debug\net9.0\EventosA.A10AF857.Up2Date
+C:\Users\Usuario\Downloads\bruno\MiAppEventos\EventosAPI.Application\obj\Debug\net9.0\EventosAPI.Application.dll
+C:\Users\Usuario\Downloads\bruno\MiAppEventos\EventosAPI.Application\obj\Debug\net9.0\refint\EventosAPI.Application.dll
+C:\Users\Usuario\Downloads\bruno\MiAppEventos\EventosAPI.Application\obj\Debug\net9.0\EventosAPI.Application.pdb
+C:\Users\Usuario\Downloads\bruno\MiAppEventos\EventosAPI.Application\obj\Debug\net9.0\ref\EventosAPI.Application.dll
