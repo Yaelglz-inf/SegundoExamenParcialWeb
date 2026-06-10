@@ -17,3 +17,23 @@ C:\Users\jose_\OneDrive\Desktop\AppCleanArchitecture\AppCleanArchitecture\MiApp.
 C:\Users\jose_\OneDrive\Desktop\AppCleanArchitecture\AppCleanArchitecture\MiApp.Infrastructure\obj\Debug\net10.0\MiApp.Infrastructure.pdb
 C:\Users\jose_\OneDrive\Desktop\AppCleanArchitecture\AppCleanArchitecture\MiApp.Infrastructure\obj\Debug\net10.0\MiApp.Infrastructure.genruntimeconfig.cache
 C:\Users\jose_\OneDrive\Desktop\AppCleanArchitecture\AppCleanArchitecture\MiApp.Infrastructure\obj\Debug\net10.0\ref\MiApp.Infrastructure.dll
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\obj\Debug\net10.0\MiApp.Infrastructure.dll
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\obj\Debug\net10.0\refint\MiApp.Infrastructure.dll
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\obj\Debug\net10.0\MiApp.Infrastructure.pdb
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\bin\Debug\net10.0\MiApp.Infrastructure.deps.json
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\bin\Debug\net10.0\MiApp.Infrastructure.runtimeconfig.json
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\bin\Debug\net10.0\MiApp.Infrastructure.dll
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\bin\Debug\net10.0\MiApp.Infrastructure.pdb
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\bin\Debug\net10.0\MiApp.Application.dll
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\bin\Debug\net10.0\MiApp.Domain.dll
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\bin\Debug\net10.0\MiApp.Domain.pdb
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\bin\Debug\net10.0\MiApp.Application.pdb
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\obj\Debug\net10.0\MiApp.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\obj\Debug\net10.0\MiApp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\obj\Debug\net10.0\MiApp.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\obj\Debug\net10.0\MiApp.Infrastructure.AssemblyInfo.cs
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\obj\Debug\net10.0\MiApp.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\obj\Debug\net10.0\MiApp.Infrastructure.sourcelink.json
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\obj\Debug\net10.0\MiApp.In.64A5F882.Up2Date
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\obj\Debug\net10.0\MiApp.Infrastructure.genruntimeconfig.cache
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Infrastructure\obj\Debug\net10.0\ref\MiApp.Infrastructure.dll

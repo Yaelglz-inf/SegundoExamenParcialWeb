@@ -9,3 +9,15 @@ C:\Users\jose_\OneDrive\Desktop\AppCleanArchitecture\AppCleanArchitecture\MiApp.
 C:\Users\jose_\OneDrive\Desktop\AppCleanArchitecture\AppCleanArchitecture\MiApp.Domain\obj\Debug\net10.0\refint\MiApp.Domain.dll
 C:\Users\jose_\OneDrive\Desktop\AppCleanArchitecture\AppCleanArchitecture\MiApp.Domain\obj\Debug\net10.0\MiApp.Domain.pdb
 C:\Users\jose_\OneDrive\Desktop\AppCleanArchitecture\AppCleanArchitecture\MiApp.Domain\obj\Debug\net10.0\ref\MiApp.Domain.dll
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Domain\bin\Debug\net10.0\MiApp.Domain.deps.json
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Domain\bin\Debug\net10.0\MiApp.Domain.dll
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Domain\bin\Debug\net10.0\MiApp.Domain.pdb
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Domain\obj\Debug\net10.0\MiApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Domain\obj\Debug\net10.0\MiApp.Domain.AssemblyInfoInputs.cache
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Domain\obj\Debug\net10.0\MiApp.Domain.AssemblyInfo.cs
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Domain\obj\Debug\net10.0\MiApp.Domain.csproj.CoreCompileInputs.cache
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Domain\obj\Debug\net10.0\MiApp.Domain.sourcelink.json
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Domain\obj\Debug\net10.0\MiApp.Domain.dll
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Domain\obj\Debug\net10.0\refint\MiApp.Domain.dll
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Domain\obj\Debug\net10.0\MiApp.Domain.pdb
+C:\Users\nvgs5\OneDrive\Escritorio\Nueva carpeta (2)\SegundoExamenParcial\MiApp.Domain\obj\Debug\net10.0\ref\MiApp.Domain.dll

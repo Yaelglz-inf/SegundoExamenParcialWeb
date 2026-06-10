@@ -3014,31 +3014,24 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\jose_\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\nvgs5\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\jose_\\OneDrive\\Desktop\\AppCleanArchitecture\\AppCleanArchitecture\\MiApp.API\\MiApp.API.csproj",
+      "projectUniqueName": "C:\\Users\\nvgs5\\OneDrive\\Escritorio\\Nueva carpeta (2)\\SegundoExamenParcial\\MiApp.API\\MiApp.API.csproj",
       "projectName": "MiApp.API",
-      "projectPath": "C:\\Users\\jose_\\OneDrive\\Desktop\\AppCleanArchitecture\\AppCleanArchitecture\\MiApp.API\\MiApp.API.csproj",
-      "packagesPath": "C:\\Users\\jose_\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\jose_\\OneDrive\\Desktop\\AppCleanArchitecture\\AppCleanArchitecture\\MiApp.API\\obj\\",
+      "projectPath": "C:\\Users\\nvgs5\\OneDrive\\Escritorio\\Nueva carpeta (2)\\SegundoExamenParcial\\MiApp.API\\MiApp.API.csproj",
+      "packagesPath": "C:\\Users\\nvgs5\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\nvgs5\\OneDrive\\Escritorio\\Nueva carpeta (2)\\SegundoExamenParcial\\MiApp.API\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\jose_\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        "C:\\Users\\nvgs5\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
       ],
       "sources": {
-        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -3046,11 +3039,11 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\jose_\\OneDrive\\Desktop\\AppCleanArchitecture\\AppCleanArchitecture\\MiApp.Application\\MiApp.Application.csproj": {
-              "projectPath": "C:\\Users\\jose_\\OneDrive\\Desktop\\AppCleanArchitecture\\AppCleanArchitecture\\MiApp.Application\\MiApp.Application.csproj"
+            "C:\\Users\\nvgs5\\OneDrive\\Escritorio\\Nueva carpeta (2)\\SegundoExamenParcial\\MiApp.Application\\MiApp.Application.csproj": {
+              "projectPath": "C:\\Users\\nvgs5\\OneDrive\\Escritorio\\Nueva carpeta (2)\\SegundoExamenParcial\\MiApp.Application\\MiApp.Application.csproj"
             },
-            "C:\\Users\\jose_\\OneDrive\\Desktop\\AppCleanArchitecture\\AppCleanArchitecture\\MiApp.Infrastructure\\MiApp.Infrastructure.csproj": {
-              "projectPath": "C:\\Users\\jose_\\OneDrive\\Desktop\\AppCleanArchitecture\\AppCleanArchitecture\\MiApp.Infrastructure\\MiApp.Infrastructure.csproj"
+            "C:\\Users\\nvgs5\\OneDrive\\Escritorio\\Nueva carpeta (2)\\SegundoExamenParcial\\MiApp.Infrastructure\\MiApp.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\nvgs5\\OneDrive\\Escritorio\\Nueva carpeta (2)\\SegundoExamenParcial\\MiApp.Infrastructure\\MiApp.Infrastructure.csproj"
             }
           }
         }
@@ -3106,7 +3099,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.301/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
