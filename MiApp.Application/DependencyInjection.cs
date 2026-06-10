@@ -2,6 +2,7 @@ using FluentValidation;
 using MediatR;
 using Microsoft.Extensions.DependencyInjection;
 using MiApp.Application.Behaviors;
+using MiApp.Application.Services;
 
 namespace MiApp.Application;
 
@@ -16,6 +17,9 @@ public static class DependencyInjection
         });
 
         services.AddValidatorsFromAssembly(typeof(DependencyInjection).Assembly);
+        
+        // Registrar HttpClient
+        services.AddHttpClient<IApiHttpClientService, ApiHttpClientService>();
 
         return services;
     }
