@@ -4,4 +4,4 @@ namespace MiApp.Application.Features.Auth.Commands.Login;
 
 public record LoginCommand(string Email, string Password) : IRequest<LoginResponse>;
 
-public record LoginResponse(string Token, string Email, string Name, string Role);
+public record LoginResponse(int UserId, string Token, string Email, string Name, string Role);

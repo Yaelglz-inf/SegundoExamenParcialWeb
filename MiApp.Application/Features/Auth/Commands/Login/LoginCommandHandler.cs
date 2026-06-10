@@ -28,6 +28,6 @@ public class LoginCommandHandler : IRequestHandler<LoginCommand, LoginResponse>
             throw new UnauthorizedAccessException("Credenciales inválidas.");
 
         var token = _jwtTokenService.GenerateToken(user);
-        return new LoginResponse(token, user.Email, user.Name, user.Role.ToString());
+        return new LoginResponse(user.Id, token, user.Email, user.Name, user.Role.ToString());
     }
 }
